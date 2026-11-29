@@ -40,6 +40,12 @@ Po každé změně napiš krátký seznam: co jsem vytvořil / přesunul / smaza
 4. **E-maily → kalendář** – `asistent/postupy/emaily.md`
 5. **Plaud → úkoly** – `asistent/postupy/plaud.md`
 6. **Trénink** – `asistent/postupy/trenink.md`
+7. **Večerní report** – `asistent/postupy/vecerni-report.md` (denně 20:45, e-mailem)
+
+## Spolehlivost
+- Každý brief/report končí sekcí **Stav systému** (co proběhlo, co selhalo).
+- Po každé změně v kalendáři v chatu napiš seznam změn.
+- Priority: škola > trénink. Finance teď neřešit.
 
 ## Zásady kvality
 - Před vytvořením události vždy zkontroluj, že už tam stejná není (stejný název ±, podobný čas). Duplicity hlas.

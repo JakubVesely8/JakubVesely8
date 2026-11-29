@@ -1,6 +1,7 @@
 # Ranní brief (Po–Pá 5:45)
 
 ## Kroky
+0. **Pojistka:** pokud už dnes brief odešel (Gmail `subject:"Brief" newer_than:12h from:me`), znovu neposílej. Pokud včerejší brief/report chybí (restart sezení), zmiň to ve Stavu systému.
 1. **Zpětný zápis včerejška (automaticky)**
    - Strava: aktivity za včerejšek → zapiš jako `typ=log` (viz `zpetny-zapis.md`, část Strava). Pokud je k aktivitě plánovaný trénink, uprav ho na skutečnost.
    - Blok Práce: pokud nevíš, kdy Jakub skončil, nech 9–17 a v briefu se zeptej.
@@ -36,8 +37,10 @@ Dnes v kostce: <1 věta – na co si dát pozor>
 2. ...
 
 🏁 TERMÍNY
-- Vstupní test AJ: zbývá 40 dní
-- Neapol HM: 13 týdnů
+- ...
+
+🩺 STAV SYSTÉMU
+- Brief/report včera: OK · Kalendář/Gmail/Strava/Plaud: OK
 ```
 
 Na odpovědi z e-mailu reaguje Jakub v novém sezení s asistentem. Pokud v Gmailu najdeš Jakubovu odpověď na předchozí brief, zpracuj ji jako první.

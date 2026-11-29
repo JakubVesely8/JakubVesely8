@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Google_Calendar__list_calendars",
+      "mcp__Google_Calendar__list_events",
+      "mcp__Google_Calendar__search_events",
+      "mcp__Google_Calendar__get_event",
+      "mcp__Google_Calendar__suggest_time",
+      "mcp__Google_Calendar__create_event",
+      "mcp__Google_Calendar__update_event",
+      "mcp__Google_Calendar__delete_event",
+      "mcp__Gmail__search_threads",
+      "mcp__Gmail__get_thread",
+      "mcp__Gmail__get_message",
+      "mcp__Gmail__create_draft",
+      "mcp__Gmail__send_message",
+      "mcp__Strava__list_activities",
+      "mcp__Strava__search_activities",
+      "mcp__Strava__get_athlete_profile",
+      "mcp__Strava__get_activity_performance",
+      "mcp__Plaud__list_files",
+      "mcp__Plaud__get_note",
+      "mcp__Plaud__get_transcript",
+      "mcp__Plaud__get_file",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git push *)",
+      "Bash(git pull *)",
+      "Bash(git status *)",
+      "Bash(git log *)"
+    ]
+  }
+}
