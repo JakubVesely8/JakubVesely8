@@ -35,7 +35,11 @@ _Živý dokument. Asistent ho doplňuje, kdykoli se dozví něco stálého. Posl
 
 ## Osobní projekty a finance
 - Poznámky z dovolené → věci, které chce rozjet (první projití Út 24. 11.)
-- Pravidelně kontrolovat finance (první blok Út 1. 12. 19:00–20:00) – zeptat se, jestli to chce měsíčně opakovat
+
+## Priority (od 29. 11. 2026)
+1. **Škola** – nejvyšší priorita, učení má přednost před vším ostatním
+2. **Tréninky**
+- Finance teď neřešit (přehled financí zrušen) – nenavrhovat, dokud to Jakub sám neotevře
 
 ## Rytmus s asistentem
 - Ranní brief: **Po–Pá 5:45**, e-mailem na Gmail
