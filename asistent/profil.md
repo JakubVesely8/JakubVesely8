@@ -18,6 +18,7 @@ _Živý dokument. Asistent ho doplňuje, kdykoli se dozví něco stálého. Posl
 - **Termín:** vstupní test z angličtiny (Ing.) splnit **do 31. 12. 2026** (v únoru hodnoceno F, 17 bodů) → hlídat, naplánovat přípravu a termín testu
 
 - Zkoušky So 28. 11. 2026: **Anglický jazyk (ing) = 2 ✅**, **Manažerská ekonomika (ing) = 4 ❌** (2. neúspěšný pokus) → najít další termín a naplánovat přípravu
+- Manažerský controlling (ing), St 2. 12. 2026 (EZK, Ing. Dagmar Čámská): **87 b = 2 ✅** (4 b pod jedničkou) – Jakub chce vidět test a chyby → nahlédnutí přes SIS do 30 dnů (do ~1. 1. 2027)
 - Strategický management (ing): 56 b = 3 ✅ Učení naplánováno Po–Čt 1 h (střídavě ME / AJ), Pá 2 h, So ráno 2 h opakování.
 
 ## Angličtina
