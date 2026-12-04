@@ -3,6 +3,7 @@
 Cíl: Jakub má každý večer jistotu, že kalendář sedí a nic neuteklo.
 
 ## Kroky
+- **Pravidlo pro naplánované běhy:** nikdy nemaž události (delete_event může čekat na schválení a zablokovat celý běh). Smazání jen navrhni v e-mailu; mazat až v živé konverzaci s Jakubem.
 1. **Zpětný zápis dneška** ze Stravy (stejně jako v ranním briefu, bez duplicit).
 2. **Plán vs. skutečnost dnes:** projdi dnešní události asistenta (`typ=plan`). Co proběhlo (Strava / Jakubova zpráva) → `typ=log`; co zjevně neproběhlo → vypiš jako otázku.
 3. **Změny dnes:** všechny události vytvořené / upravené / smazané dnes (podle `updated`) – seznam s časy.

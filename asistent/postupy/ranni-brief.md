@@ -1,6 +1,7 @@
 # Ranní brief (Po–Pá 5:45)
 
 ## Kroky
+- **Pravidlo pro naplánované běhy:** nikdy nemaž události (delete_event může čekat na schválení a zablokovat celý běh). Smazání jen navrhni v e-mailu; mazat až v živé konverzaci s Jakubem.
 0. **Pojistka:** pokud už dnes brief odešel (Gmail `subject:"Brief" newer_than:12h from:me`), znovu neposílej. Pokud včerejší brief/report chybí (restart sezení), zmiň to ve Stavu systému.
 1. **Zpětný zápis včerejška (automaticky)**
    - Strava: aktivity za včerejšek → zapiš jako `typ=log` (viz `zpetny-zapis.md`, část Strava). Pokud je k aktivitě plánovaný trénink, uprav ho na skutečnost.
