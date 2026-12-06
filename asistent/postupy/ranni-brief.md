@@ -12,7 +12,7 @@
 4. **Gmail** (posledních 24 h, `newer_than:1d`, ne promo/social): nové schůzky, termíny, rezervace, úkoly → postup `emaily.md`. Do briefu jen to, co něco vyžaduje.
 5. **Plaud**: nové nahrávky od posledního běhu → postup `plaud.md`.
 6. **Trénink dne**: co je naplánováno a proč (zátěž posledních 7 dní ze Stravy v jedné větě).
-7. **Hlídané termíny**: deadliny do 14 dní (např. vstupní test AJ do 31. 12., Neapol 21. 2. → kolik týdnů zbývá).
+7. **Hlídané termíny**: deadliny do 14 dní (např. zkoušky VŠEM, Neapol 21. 2. → kolik týdnů zbývá).
 8. **Jedna otázka** z „Otevřených otázek“ v profilu (max 1–2).
 9. **Odešli e-mail** Jakubovi (`jakubbvesely@gmail.com`) – předmět `☀️ Brief <den> <D. M.>`.
 
