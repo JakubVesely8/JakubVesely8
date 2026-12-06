@@ -22,8 +22,8 @@ _Živý dokument. Asistent ho doplňuje, kdykoli se dozví něco stálého. Posl
 - Systémy řízení (ing), Pá 4. 12. 2026 (EZK, doc. Vrabcová): **97 b = 1 ✅**
 - Projektový management (ing): zkouška **Čt 10. 12. 2026 14:00**, V_404 (EZK)
 - So 12. 12. 2026: zkoušky Ekonomické a sociální inovace 13:00 + Krizový management 14:00 (V_404, EZK)
-- Právo (ing): zkouška **St 16. 12. 2026** (čas doplnit; přesunuto z Po 14. 12.)
-- Manažerská ekonomika (ing): další pokus So 19. 12. 2026
+- Právo (ing): zkouška **St 16. 12. 2026 10:00**, V_404 (přesunuto z Po 14. 12.)
+- Manažerská ekonomika (ing): 3. pokus **So 19. 12. 2026 13:00**, V_404
 - Strategický management (ing): 56 b = 3 ✅ Učení naplánováno Po–Čt 1 h (střídavě ME / AJ), Pá 2 h, So ráno 2 h opakování.
 
 ## Angličtina
