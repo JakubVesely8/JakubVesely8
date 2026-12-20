@@ -36,7 +36,17 @@ _Živý dokument. Asistent ho doplňuje, kdykoli se dozví něco stálého. Posl
 - Plavání s coachem (např. Út 7:00), ranní slot 6:00–7:30 bývá na plavání/gym
 - HM Milano 22. 11. 2026: 21,32 km, moving 2:00:05 (~5:38/km)
 - **Závod:** půlmaraton **Neapol, ne 21. 2. 2027, 9:00** (pokoj pro 3, ~500 €)
-- Tréninkový plán zatím **není** – tréninky jsou neorganizované. Postavit plán je priorita (viz `postupy/trenink.md`).
+- **Tréninková šablona platí** (Jakub 20. 12.: „trénink už máme definovaný“) = kostra z `postupy/trenink.md`, používaná od týdne 14. 12.:
+  | Den | Ráno | Večer |
+  |---|---|---|
+  | Po | – | Běh lehce 45′ |
+  | Út | Plavání s coachem 7:00 (hotel Axa) | Kolo ROUVY 60′ |
+  | St | Posilovna 6:30 | Běh tempo / intervaly |
+  | Čt | Plavání | Kolo lehce / volno |
+  | Pá | – | Volno (regenerace) |
+  | So | Dlouhé kolo (mimo výuku VŠEM) | – |
+  | Ne | Dlouhý běh | Plavání technika |
+  Do Neapole má běh prioritu: dlouhý běh +10 %/týden, každý 4. týden odlehčený, 2 týdny tapering. Lekce angličtiny 8:00 → ranní trénink do 7:30.
 - Od 21. 12. 2026 **návrat do tréninkového drillu** po zkouškovém (pauza 13.–20. 12., jen kolo 19. 12.).
 - Zdraví: ploché nohy / vložky – lékař Ave Clinic (MUDr. Přidal) **Út 5. 1. 2027 17:30**, potvrzeno
 - Vstupní testy pro plán (přání z Plaudu 23. 11.): FTP 20′ kolo St 2. 12., běh 30′ prah Ne 6. 12.
