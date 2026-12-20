@@ -1,6 +1,6 @@
 # Profil – Jakub Veselý
 
-_Živý dokument. Asistent ho doplňuje, kdykoli se dozví něco stálého. Poslední úprava: 2026-11-21._
+_Živý dokument. Asistent ho doplňuje, kdykoli se dozví něco stálého. Poslední úprava: 2026-12-20._
 
 ## Základ
 - Praha, časové pásmo Europe/Prague
@@ -23,7 +23,8 @@ _Živý dokument. Asistent ho doplňuje, kdykoli se dozví něco stálého. Posl
 - Projektový management (ing): zkouška **Čt 10. 12. 2026 14:00**, V_404 (EZK)
 - So 12. 12. 2026: zkoušky Ekonomické a sociální inovace 13:00 + Krizový management 14:00 (V_404, EZK)
 - Právo (ing): zkouška **St 16. 12. 2026 10:00**, V_404 (přesunuto z Po 14. 12.)
-- Manažerská ekonomika (ing): 3. pokus **So 19. 12. 2026 13:00**, V_404
+- Manažerská ekonomika (ing): 3. pokus **Ne 20. 12. 2026 13:00** (přehlášeno ze So) → **79 b = 2 ✅**
+- **Zimní zkouškové 2026 hotové** (20. 12.): PM 1, Právo 1, Inovace 2, KM 2, ME 2, Diplomový seminář zápočet
 - Strategický management (ing): 56 b = 3 ✅ Učení naplánováno Po–Čt 1 h (střídavě ME / AJ), Pá 2 h, So ráno 2 h opakování.
 
 ## Angličtina
@@ -36,6 +37,7 @@ _Živý dokument. Asistent ho doplňuje, kdykoli se dozví něco stálého. Posl
 - HM Milano 22. 11. 2026: 21,32 km, moving 2:00:05 (~5:38/km)
 - **Závod:** půlmaraton **Neapol, ne 21. 2. 2027, 9:00** (pokoj pro 3, ~500 €)
 - Tréninkový plán zatím **není** – tréninky jsou neorganizované. Postavit plán je priorita (viz `postupy/trenink.md`).
+- Od 21. 12. 2026 **návrat do tréninkového drillu** po zkouškovém (pauza 13.–20. 12., jen kolo 19. 12.).
 - Zdraví: ploché nohy / vložky – lékař Ave Clinic (MUDr. Přidal) **Út 5. 1. 2027 17:30**, potvrzeno
 - Vstupní testy pro plán (přání z Plaudu 23. 11.): FTP 20′ kolo St 2. 12., běh 30′ prah Ne 6. 12.
 
@@ -46,6 +48,15 @@ _Živý dokument. Asistent ho doplňuje, kdykoli se dozví něco stálého. Posl
 1. **Škola** – nejvyšší priorita, učení má přednost před vším ostatním
 2. **Tréninky**
 - Finance teď neřešit (přehled financí zrušen) – nenavrhovat, dokud to Jakub sám neotevře
+
+## Zásady plánování (Jakubovo přání 20. 12. 2026 – závazné)
+Po zkouškovém v prosinci 2026 (ME 3. pokus, prezentace v práci a zkouška v jednom týdnu, rušení tréninků na poslední chvíli) Jakub nechce znovu tlak kvůli času. Proto:
+- **Kalendář brát velmi zodpovědně** – plán musí být realistický, ne přání.
+- **Škola s předstihem:** jakmile je známý termín zkoušky/deadlinu, hned naplánovat učení rozložené do týdnů (ne nárazově ve finále). Upozornit ≥3 týdny dopředu.
+- **Kolize hlídat dopředu:** pracovní akce (prezentace apod.) a školní termíny ve stejném týdnu hlásit v týdenním plánu a hledat řešení hned.
+- **Rezerva:** každý den nechat volné okno (min. 30–60 min) a v týdnu jeden volnější večer – nebalit den na doraz.
+- **Trénink = drill:** pevná týdenní šablona, pravidelnost. Neškrtat bez náhrady; při kolizi zkrátit, ne zrušit.
+- V týdenním plánu vždy sekce „⚠️ Rizika týdne“ (kde hrozí tlak).
 
 ## Rytmus s asistentem
 - Ranní brief: **Po–Pá 5:45**, e-mailem na Gmail
