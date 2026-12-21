@@ -18,7 +18,7 @@ _Živý dokument. Asistent ho doplňuje, kdykoli se dozví něco stálého. Posl
 - Angličtina (Ing.) je **splněná** – zkouška Anglický jazyk 28. 11. 2026 = 2 ✅. Vstupní test už nehlídat.
 
 - Zkoušky So 28. 11. 2026: **Anglický jazyk (ing) = 2 ✅**, **Manažerská ekonomika (ing) = 4 ❌** (2. neúspěšný pokus) → najít další termín a naplánovat přípravu
-- Manažerský controlling (ing), St 2. 12. 2026 (EZK, Ing. Dagmar Čámská): **87 b = 2 ✅** (4 b pod jedničkou) – Jakub chce vidět test a chyby → nahlédnutí přes SIS do 30 dnů (do ~1. 1. 2027)
+- Manažerský controlling (ing), St 2. 12. 2026 (EZK, Ing. Dagmar Čámská): **87 b = 2 ✅** (4 b pod jedničkou) – nahlédnutí do testu už neřešit (Jakub 21. 12.)
 - Systémy řízení (ing), Pá 4. 12. 2026 (EZK, doc. Vrabcová): **97 b = 1 ✅**
 - Projektový management (ing): zkouška **Čt 10. 12. 2026 14:00**, V_404 (EZK)
 - So 12. 12. 2026: zkoušky Ekonomické a sociální inovace 13:00 + Krizový management 14:00 (V_404, EZK)
