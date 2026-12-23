@@ -68,6 +68,10 @@ Po zkouškovém v prosinci 2026 (ME 3. pokus, prezentace v práci a zkouška v j
 - **Trénink = drill:** pevná týdenní šablona, pravidelnost. Neškrtat bez náhrady; při kolizi zkrátit, ne zrušit.
 - V týdenním plánu vždy sekce „⚠️ Rizika týdne“ (kde hrozí tlak).
 
+## Komunikace s asistentem
+- **Nejdřív si to ověř v Gmailu, pak se ptej** (Jakub 23. 12.): potvrzení, platby, rezervace, výsledky apod. dohledat v mailu sám, otázkou obtěžovat jen když tam odpověď není.
+- Volno přes svátky 2026: 24.–25. 12. volno, 28.–31. 12. pracuje (Silvestr možná volno – nerozhodnuto), 1. 1. svátek.
+
 ## Rytmus s asistentem
 - Ranní brief: **Po–Pá 5:45**, e-mailem na Gmail
 - Týdenní plánování: **neděle večer** (~19:00)
